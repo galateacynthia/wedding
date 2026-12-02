@@ -113,11 +113,14 @@
             </a>
 
             <!-- 導航連結 -->
-            <nav class="flex items-center space-x-4 sm:space-x-8 text-sm sm:text-base tracking-wider">
+            <nav class="flex items-center space-x-3 sm:space-x-7 text-xs sm:text-base tracking-wider">
+                <a href="#about" class="text-morandi-charcoal hover:text-morandi-sand transition-colors">
+                    關於我們
+                </a>
                 <a href="#details" class="text-morandi-charcoal hover:text-morandi-sand transition-colors">
                     婚禮詳情
                 </a>
-                <a href="#rsvp" class="px-4 py-1.5 rounded-full bg-morandi-sand text-white hover:bg-morandi-sage transition-colors shadow-sm font-medium">
+                <a href="#rsvp" class="px-3.5 sm:px-4 py-1.5 rounded-full bg-morandi-sand text-white hover:bg-morandi-sage transition-colors shadow-sm font-medium">
                     出席回函
                 </a>
             </nav>
@@ -154,7 +157,7 @@
                 誠摯邀請您見證我們的幸福時刻
             </p>
             <p class="text-base sm:text-lg tracking-[0.2em] text-morandi-sageDark font-medium mb-10">
-                民國 116 年 1 月 1 日 (星期五) &nbsp;|&nbsp; <span class="font-serifEn">2027 . 01 . 01</span>
+                民國 116 年 1 月 1 日 12:00 午宴 &nbsp;|&nbsp; <span class="font-serifEn">2027 . 01 . 01</span>
             </p>
 
             <!-- 2. 藝術感倒數計時器 (獨立白色微光卡片 + 垂直細線分隔) -->
@@ -204,12 +207,43 @@
         </div>
 
         <!-- 向下滑動提示 -->
-        <a href="#details" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center text-morandi-muted hover:text-morandi-sand transition-colors">
+        <a href="#about" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center text-morandi-muted hover:text-morandi-sand transition-colors">
             <span class="font-serifEn text-xs tracking-[0.25em] uppercase mb-1">Scroll</span>
             <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
             </svg>
         </a>
+    </section>
+
+    <!-- 關於我們區塊 -->
+    <section id="about" class="py-20 sm:py-24 px-4 sm:px-6 bg-morandi-cream">
+        <div class="max-w-2xl mx-auto text-center">
+            <span class="font-serifEn text-sm tracking-[0.3em] text-morandi-sand uppercase block mb-2">About Us</span>
+            <h2 class="text-2xl sm:text-3xl font-medium tracking-widest text-morandi-charcoal">關於我們</h2>
+            <div class="w-10 h-[1px] bg-morandi-sage mx-auto mt-4 mb-8"></div>
+
+            <div class="bg-white/80 rounded-[2rem] p-8 sm:p-10 shadow-soft-glow border border-morandi-sand/20 space-y-6">
+                <p class="font-serifEn italic text-lg sm:text-xl text-morandi-sageDark">
+                    “Two souls with but a single thought, two hearts that beat as one.”
+                </p>
+                <p class="text-sm sm:text-base text-morandi-charcoal/85 leading-loose tracking-wider">
+                    從相遇、相知到相惜，我們在平凡的日子裡寫下屬於彼此的溫柔篇章。<br class="hidden sm:inline">
+                    在這個充滿愛與感恩的日子裡，<span class="no-wrap-text font-medium text-morandi-charcoal">陳柏瑄</span> 與 <span class="no-wrap-text font-medium text-morandi-charcoal">吳佩琪</span> 誠摯邀請生命中最重要的您，<br class="hidden sm:inline">
+                    蒞臨 <span class="no-wrap-text font-medium text-morandi-sand">彰化唯愛庭園</span>，共同見證我們攜手邁向人生新旅程的幸福時刻。
+                </p>
+                <div class="pt-2 flex items-center justify-center gap-6 text-sm tracking-widest text-morandi-muted">
+                    <div>
+                        <span class="block font-serifEn text-xs uppercase text-morandi-sand mb-1">Groom</span>
+                        <span class="text-base font-medium text-morandi-charcoal no-wrap-text">陳柏瑄</span>
+                    </div>
+                    <span class="h-8 w-[1px] bg-morandi-sand/40"></span>
+                    <div>
+                        <span class="block font-serifEn text-xs uppercase text-morandi-sand mb-1">Bride</span>
+                        <span class="text-base font-medium text-morandi-charcoal no-wrap-text">吳佩琪</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
     <!-- 3. 婚禮詳情：垂直 V-Card 設計 + 6. 手機版 no-wrap 優化 + 7. 摺疊式交通指引 -->
