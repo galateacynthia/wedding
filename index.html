@@ -107,9 +107,9 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
             <!-- 新人姓名縮寫 -->
             <a href="#hero" class="text-base sm:text-lg font-medium tracking-widest text-morandi-charcoal flex items-center gap-1.5">
-                <span class="text-morandi-sand no-wrap">吳佩琪</span>
-                <span class="font-serifEn italic text-sm text-morandi-sage">&amp;</span>
                 <span class="text-morandi-sand no-wrap">陳柏瑄</span>
+                <span class="font-serifEn italic text-sm text-morandi-sage">&amp;</span>
+                <span class="text-morandi-sand no-wrap">吳佩琪</span>
             </a>
 
             <!-- 導航連結 -->
@@ -485,42 +485,18 @@
                                 </div>
                             </div>
                         </div>
-
-                        <!-- 欄位 5: 是否需要兒童椅 HIGH CHAIR NEEDED - 下拉選單保持純中文 -->
-                        <div>
-                            <label for="child-chair" class="block text-sm font-medium text-morandi-charcoal tracking-wider mb-2">
-                                是否需要兒童椅 <span class="font-serifEn text-xs text-morandi-sand uppercase ml-1">HIGH CHAIR NEEDED</span>
-                            </label>
-                            <div class="relative">
-                                <select 
-                                    id="child-chair" 
-                                    class="w-full px-4 py-3 rounded-xl bg-morandi-cream/60 border border-morandi-sand/30 text-morandi-charcoal appearance-none focus:outline-none focus:border-morandi-sand focus:ring-2 focus:ring-morandi-sand/20 transition-all"
-                                >
-                                    <option value="" selected>請選擇是否需要兒童椅</option>
-                                    <option value="不需要">不需要</option>
-                                    <option value="需要 1 張兒童椅">需要 1 張兒童椅</option>
-                                    <option value="需要 2 張兒童椅">需要 2 張兒童椅</option>
-                                    <option value="需要 3 張以上（請於下方備註）">需要 3 張以上（請於下方備註）</option>
-                                </select>
-                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-morandi-muted">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                                    </svg>
-                                </div>
-                            </div>
-                        </div>
                     </div>
 
-                    <!-- 欄位 6: 給新人的祝福與備註 MESSAGE & NOTES (entry.1236623337) - 嚴格保持空白 -->
+                    <!-- 欄位 5: 祝福留言與備註 MESSAGE & NOTES (entry.1563689502) -->
                     <div>
                         <label for="guest-message" class="block text-sm font-medium text-morandi-charcoal tracking-wider mb-2">
-                            給新人的祝福與備註 <span class="font-serifEn text-xs text-morandi-sand uppercase ml-1">MESSAGE &amp; NOTES</span>
+                            祝福留言與備註 <span class="font-serifEn text-xs text-morandi-sand uppercase ml-1">MESSAGE &amp; NOTES</span>
                         </label>
                         <textarea 
                             id="guest-message" 
-                            name="entry.1236623337" 
+                            name="entry.1563689502" 
                             rows="3" 
-                            placeholder="寫下對柏瑄與佩琪的祝福，或補充素食人數與特殊需求..."
+                            placeholder="想對新人說的祝福，或特殊飲食需求備註（如素食人數等）"
                             class="w-full px-4 py-3 rounded-xl bg-morandi-cream/60 border border-morandi-sand/30 text-morandi-charcoal focus:outline-none focus:border-morandi-sand focus:ring-2 focus:ring-morandi-sand/20 transition-all resize-none"
                         ></textarea>
                     </div>
@@ -530,70 +506,66 @@
                         <button 
                             type="submit" 
                             id="submit-btn"
-                            class="w-full py-3.5 px-6 rounded-full bg-morandi-sand hover:bg-morandi-sageDark text-white font-medium tracking-[0.2em] shadow-soft-glow transition-all duration-300 flex items-center justify-center gap-2"
+                            class="w-full py-3.5 px-6 rounded-full bg-morandi-sand text-white font-medium tracking-widest text-base hover:bg-morandi-sage active:scale-[0.99] transition-all shadow-soft-glow"
                         >
-                            <span>送出出席回函</span>
-                            <span class="font-serifEn text-xs uppercase tracking-widest opacity-90">SUBMIT</span>
+                            送出出席回函 <span class="font-serifEn text-sm ml-1">Submit RSVP</span>
                         </button>
                     </div>
                 </form>
 
-                <!-- 提交成功訊息框 (優雅取代 alert) -->
-                <div id="rsvp-success-msg" class="hidden text-center py-8 space-y-4">
-                    <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-morandi-sage/20 text-morandi-sageDark mb-2">
+                <!-- 提交成功提示畫面 -->
+                <div id="rsvp-success" class="hidden text-center py-8 space-y-4">
+                    <div class="w-14 h-14 rounded-full bg-morandi-sage/15 text-morandi-sageDark flex items-center justify-center mx-auto">
                         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
                         </svg>
                     </div>
-                    <h3 class="text-xl font-medium text-morandi-charcoal tracking-widest">感謝您的回覆！</h3>
-                    <p class="text-sm text-morandi-muted leading-relaxed">
-                        我們已順利收到您的出席資訊與祝福，<br>期待在 <span class="no-wrap font-medium text-morandi-charcoal">彰化唯愛庭園</span> 與您相見！
+                    <h3 class="text-xl font-medium text-morandi-charcoal tracking-wider">感謝您的回覆！</h3>
+                    <p id="success-summary" class="text-sm text-morandi-muted leading-relaxed">
+                        我們已收到您的出席資訊，期待在婚禮當天與您相見。
                     </p>
-                    <button 
-                        type="button" 
-                        id="reset-form-btn"
-                        class="mt-4 px-6 py-2 rounded-full border border-morandi-sand/50 text-xs tracking-widest text-morandi-charcoal hover:bg-morandi-sand/10 transition-colors"
-                    >
-                        重新填寫表單
-                    </button>
+                    <div class="pt-3">
+                        <button 
+                            type="button" 
+                            id="reset-rsvp-btn"
+                            class="text-xs text-morandi-sand hover:text-morandi-sageDark underline underline-offset-4 tracking-wider"
+                        >
+                            重新填寫或修改回覆
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- 頁尾 Footer -->
-    <footer class="py-10 text-center border-t border-morandi-sand/20 bg-morandi-cream">
-        <p class="text-xl text-morandi-charcoal tracking-widest font-medium mb-2">
-            <span class="no-wrap">陳柏瑄</span> &amp; <span class="no-wrap">吳佩琪</span>
+    <footer class="py-10 px-4 text-center bg-morandi-paper/60 border-t border-morandi-sand/20">
+        <p class="font-serifEn text-sm tracking-[0.25em] text-morandi-sageDark uppercase mb-1">
+            Po-Hsuan &amp; Pei-Chi
         </p>
-        <p class="font-serifEn text-xs tracking-[0.3em] text-morandi-muted uppercase">
-            2027 . 01 . 01 &bull; <span class="no-wrap">彰化唯愛庭園</span>
+        <p class="text-xs text-morandi-muted tracking-widest">
+            2027 . 01 . 01 &nbsp;|&nbsp; <span class="no-wrap">彰化唯愛庭園</span>
         </p>
     </footer>
 
-    <!-- 互動邏輯腳本 -->
     <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // ==========================================
-            // 1. 藝術感倒數計時器邏輯
-            // 目標時間：民國116年(2027年)1月1日 12:00:00 午宴開席
-            // ==========================================
+        // 1. 婚禮倒數計時器 (民國 116 年 1 月 1 日 12:00 = 2027-01-01T12:00:00+08:00)
+        (function initCountdown() {
             const weddingDate = new Date('2027-01-01T12:00:00+08:00').getTime();
+            const daysEl = document.getElementById('cd-days');
+            const hoursEl = document.getElementById('cd-hours');
+            const minutesEl = document.getElementById('cd-minutes');
+            const secondsEl = document.getElementById('cd-seconds');
 
-            const elDays = document.getElementById('cd-days');
-            const elHours = document.getElementById('cd-hours');
-            const elMinutes = document.getElementById('cd-minutes');
-            const elSeconds = document.getElementById('cd-seconds');
-
-            function updateCountdown() {
+            function updateTimer() {
                 const now = new Date().getTime();
                 const distance = weddingDate - now;
 
                 if (distance <= 0) {
-                    elDays.textContent = '00';
-                    elHours.textContent = '00';
-                    elMinutes.textContent = '00';
-                    elSeconds.textContent = '00';
+                    daysEl.textContent = '00';
+                    hoursEl.textContent = '00';
+                    minutesEl.textContent = '00';
+                    secondsEl.textContent = '00';
                     return;
                 }
 
@@ -602,101 +574,86 @@
                 const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
                 const seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
-                elDays.textContent = String(days).padStart(2, '0');
-                elHours.textContent = String(hours).padStart(2, '0');
-                elMinutes.textContent = String(minutes).padStart(2, '0');
-                elSeconds.textContent = String(seconds).padStart(2, '0');
+                daysEl.textContent = String(days).padStart(2, '0');
+                hoursEl.textContent = String(hours).padStart(2, '0');
+                minutesEl.textContent = String(minutes).padStart(2, '0');
+                secondsEl.textContent = String(seconds).padStart(2, '0');
             }
 
-            updateCountdown();
-            setInterval(updateCountdown, 1000);
+            updateTimer();
+            setInterval(updateTimer, 1000);
+        })();
 
-            // ==========================================
-            // 2. 交通指引摺疊面板 (Accordion) 互動
-            // ==========================================
-            const accordionBtn = document.getElementById('traffic-accordion-btn');
-            const accordionContent = document.getElementById('traffic-accordion-content');
-            const accordionIcon = document.getElementById('traffic-accordion-icon');
+        // 2. 交通指引手風琴 (Accordion) 切換
+        (function initAccordion() {
+            const btn = document.getElementById('traffic-accordion-btn');
+            const content = document.getElementById('traffic-accordion-content');
+            const icon = document.getElementById('traffic-accordion-icon');
 
-            accordionBtn.addEventListener('click', () => {
-                const isOpen = accordionContent.classList.contains('open');
-                if (isOpen) {
-                    accordionContent.classList.remove('open');
-                    accordionIcon.classList.remove('rotate-180');
-                    accordionBtn.setAttribute('aria-expanded', 'false');
-                } else {
-                    accordionContent.classList.add('open');
-                    accordionIcon.classList.add('rotate-180');
-                    accordionBtn.setAttribute('aria-expanded', 'true');
-                }
+            btn.addEventListener('click', () => {
+                const isOpen = content.classList.toggle('open');
+                btn.setAttribute('aria-expanded', String(isOpen));
+                icon.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
             });
+        })();
 
-            // ==========================================
-            // 3. 智能表單邏輯：人數 > 0 才顯示飲食需求與兒童椅
-            // ==========================================
+        // 3. RSVP 智能表單邏輯與隱藏式 Iframe 提交處理
+        (function initRsvpForm() {
+            const form = document.getElementById('rsvp-form');
             const guestCountInput = document.getElementById('guest-count');
             const attendingDetailsGroup = document.getElementById('attending-details-group');
-            const childChairSelect = document.getElementById('child-chair');
             const dietaryPrefSelect = document.getElementById('dietary-pref');
+            const submitBtn = document.getElementById('submit-btn');
+            const successBox = document.getElementById('rsvp-success');
+            const successSummary = document.getElementById('success-summary');
+            const resetBtn = document.getElementById('reset-rsvp-btn');
 
-            function toggleAttendingFields() {
+            // 根據參加人數動態顯示/隱藏飲食需求
+            function handleGuestCountChange() {
                 const count = parseInt(guestCountInput.value, 10);
                 if (!isNaN(count) && count > 0) {
                     attendingDetailsGroup.classList.remove('hidden');
+                    dietaryPrefSelect.setAttribute('required', 'required');
                 } else {
                     attendingDetailsGroup.classList.add('hidden');
-                    // 若人數為 0 或清空，重設隱藏欄位值
-                    childChairSelect.value = '';
+                    dietaryPrefSelect.removeAttribute('required');
                     dietaryPrefSelect.value = '';
                 }
             }
 
-            guestCountInput.addEventListener('input', toggleAttendingFields);
-            guestCountInput.addEventListener('change', toggleAttendingFields);
+            guestCountInput.addEventListener('input', handleGuestCountChange);
+            guestCountInput.addEventListener('change', handleGuestCountChange);
 
-            // ==========================================
-            // 4. 隱藏式 Iframe 提交反饋處理
-            // ==========================================
-            const rsvpForm = document.getElementById('rsvp-form');
-            const submitBtn = document.getElementById('submit-btn');
-            const successMsg = document.getElementById('rsvp-success-msg');
-            const resetFormBtn = document.getElementById('reset-form-btn');
-            let isSubmitting = false;
-
-            rsvpForm.addEventListener('submit', () => {
-                isSubmitting = true;
+            // 提交表單後顯示確認訊息
+            form.addEventListener('submit', () => {
                 submitBtn.disabled = true;
-                submitBtn.innerHTML = '<span>傳送中...</span>';
+                submitBtn.textContent = '資料傳送中...';
 
-                // 若有選擇兒童椅需求，自動合併寫入備註欄位 (entry.1236623337) 一併傳送至 Google Form
-                const chairVal = childChairSelect.value.trim();
-                const msgTextarea = document.getElementById('guest-message');
-                if (chairVal && chairVal !== '不需要') {
-                    const originalMsg = msgTextarea.value.trim();
-                    msgTextarea.value = originalMsg 
-                        ? `[兒童椅：${chairVal}] ${originalMsg}` 
-                        : `[兒童椅：${chairVal}]`;
-                }
-                
-                // 等待隱藏式 Iframe 完成背景提交後顯示成功卡片
+                const guestName = document.getElementById('guest-name').value.trim();
+                const count = parseInt(guestCountInput.value, 10);
+
                 setTimeout(() => {
-                    if (isSubmitting) {
-                        rsvpForm.classList.add('hidden');
-                        successMsg.classList.remove('hidden');
-                        isSubmitting = false;
-                        submitBtn.disabled = false;
-                        submitBtn.innerHTML = '<span>送出出席回函</span><span class="font-serifEn text-xs uppercase tracking-widest opacity-90">SUBMIT</span>';
+                    form.classList.add('hidden');
+                    successBox.classList.remove('hidden');
+
+                    if (!isNaN(count) && count > 0) {
+                        successSummary.textContent = `${guestName} 您好，我們已為您登記 ${count} 位出席席次，期待在婚禮當天與您相見！`;
+                    } else {
+                        successSummary.textContent = `${guestName} 您好，感謝您的回覆與祝福，雖然這次無法相聚，我們仍深深感受到您的心意！`;
                     }
-                }, 800);
+                }, 600);
             });
 
-            resetFormBtn.addEventListener('click', () => {
-                rsvpForm.reset();
-                toggleAttendingFields();
-                successMsg.classList.add('hidden');
-                rsvpForm.classList.remove('hidden');
+            // 重新填寫按鈕
+            resetBtn.addEventListener('click', () => {
+                form.reset();
+                handleGuestCountChange();
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '送出出席回函 <span class="font-serifEn text-sm ml-1">Submit RSVP</span>';
+                successBox.classList.add('hidden');
+                form.classList.remove('hidden');
             });
-        });
+        })();
     </script>
 </body>
 </html>
